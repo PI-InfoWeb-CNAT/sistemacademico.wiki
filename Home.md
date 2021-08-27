@@ -1,19 +1,17 @@
-# Documento de Visão
+# Documento de Visão - Colônia de Férias do IFRN
 
-## Sistema de Agendamento de Serviços
-
-### Histórico da Revisão 
+## Histórico da Revisão 
 
 |  Data  | Versão | Descrição | Autor |
 |:-------|:-------|:----------|:------|
 | 19/06/2021 |  **`1.00`** | Versão Inicial  | Gilbert Azevedo |
 
 
-### 1. Objetivo do Projeto 
+## 1. Objetivo do Projeto 
 
 O projeto __Agendamento de Serviços__ tem como objetivo prover uma solução simples, acessível e padronizada para o agendamento de serviços através da Internet.
 
-### 2. Descrição do Problema 
+## 2. Descrição do Problema 
 
 |         __        | __   |
 |:------------------|:-----|
@@ -22,7 +20,7 @@ O projeto __Agendamento de Serviços__ tem como objetivo prover uma solução si
 | **_cujo impacto é_**| Dificuldade no agendamento do atendimento, dificuldade na contratação dos serviços, perda de clientes (empresas e profissionais) e não realização de serviços (clientes). |
 | **_uma boa solução seria_** | Um sistema na Internet que permita aos profissionais e empresas informar a disponibilidade de horários de atendimento, facilitando o agendamento desses atendimentos para seus clientes. E para os clientes, um sistema que facilite a busca de profissionais e empresas para agendamento de um atendimento. |
 
-### 3. Descrição dos Usuários
+## 3. Descrição dos Usuários
 
 | Nome | Descrição | Responsabilidades |
 |:---  |:--- |:--- |
@@ -30,7 +28,7 @@ O projeto __Agendamento de Serviços__ tem como objetivo prover uma solução si
 | Funcionário  | Realiza as atividades relacionadas ao controle da agenda de serviços | Mantém o cadastro de serviços; consulta a situação das agendas de serviços; mantém a agenda de atendimento; confirma o agendamento de clientes e exclui o agendamento de clientes |
 | Cliente | Realiza as atividades relacionadas ao agendamento do serviço | Realiza o próprio cadastro no sistema; consulta a agenda de serviços e disponibilidades de atendimento; agenda um serviço; consulta seus agendamentos e cancela um agendamento |
 
-### 4. Descrição do Ambiente dos Usuários
+## 4. Descrição do Ambiente dos Usuários
 
 Em várias atividades do cotidiano humano é necessário agendar um horário determinado para que uma ação específica seja realizada. Isso ocorre, por exemplo, quando um automóvel vai ser revisado em uma oficina, quando um médico vai consultar um paciente ou quando consertos diversos (hidráulicos, elétricos, dentre outros) são realizados em uma residência. 
 
@@ -38,23 +36,23 @@ Em muitas dessas situações, o cliente precisa atualmente estabelecer um contat
 
 Desta forma, a ideia central do sistema é permitir que empresas e profissionais registrem suas disponibilidades de atendimento e que clientes, em geral, possam consultar e agendar horários para realização e contratação de serviços. Com isso, o sistema pode estabelecer um canal de comunicação mais ágil entre clientes e empresas ou profissionais.
 
-### 5. Principais Necessidades dos Usuários
+## 5. Principais Necessidades dos Usuários
 
 Para empresas e profissionais, a necessidade é divulgar sua disponibilidade de atendimentos para viabilizar, de forma mais eficiente, o atendimento dos seus clientes.
 
 Para os clientes, as necessidades são encontrar profissionais e empresas prestadoras de serviço e agendar atendimentos com estes de acordo as disponibilidades de tempo dos envolvidos.
 
-### 6.	Alternativas Concorrentes
+## 6.	Alternativas Concorrentes
 
 As alternativas concorrentes são, em geral, específicas para uma empresa ou profissional. A ideia do sistema proposto é prover uma solução simples, acessível e padronizada para o agendamento de serviços e que pode ser utilizada por quaisquer profissionais e empresas.
 
-### 7.	Visão Geral do Produto
+## 7.	Visão Geral do Produto
 
 Em resumo, o sistema de Agendamento de Serviços é uma aplicação que permite empresas e profissionais registrarem suas disponibilidades de atendimento aos seus clientes, de forma que estes possam consultar e agendar horários para realização de serviços.
 
 O sistema deve ter uma interface amigável e permitir o acesso concorrente de clientes para agendamento de um horário de atendimento.
 
-### 8. Requisitos Funcionais
+## 8. Requisitos Funcionais
 
 | Código | Nome | Descrição |
 |:---  |:--- |:--- |
@@ -67,7 +65,7 @@ O sistema deve ter uma interface amigável e permitir o acesso concorrente de cl
 | RF07 | Consulta de Agendamento | Cliente consulta atendimentos agendados, podendo cancelar um agendamento |
 
 
-### 9. Requisitos Não-funcionais
+## 9. Requisitos Não-funcionais
 
  Código | Nome | Descrição | Categoria | Classificação
 |:---  |:--- |:--- |:--- |:--- |
