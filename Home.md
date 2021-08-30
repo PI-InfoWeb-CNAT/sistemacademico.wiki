@@ -73,3 +73,6 @@ O sistema deve ter uma interface web amigável e responsiva além de permitir o 
 | RNF03  | Controle de acesso    | Só usuários autenticados podem ter acesso ao sistema, com exceção ao auto cadastramento do usuário.                                              | Segurança   | Obrigatório   |
 | RNF04  | Tempo de resposta     | A comunicação entre o servidor e o cliente deve ocorrer em tempo hábil                                                                           | Performance | Desejável     |
 | RNF05  | Sistema Web           | A aplicação deve ser um site.                                                                                                                    | Arquitetura | Obrigatório   |
+
+## 10. Casos de uso
+
