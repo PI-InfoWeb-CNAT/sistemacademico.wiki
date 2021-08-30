@@ -1,77 +1,75 @@
 # Documento de Visão - Colônia de Férias do IFRN
 
-## Histórico da Revisão 
+## Histórico da Revisão
 
-|  Data  | Versão | Descrição | Autor |
-|:-------|:-------|:----------|:------|
-| 19/06/2021 |  **`1.00`** | Versão Inicial  | Gilbert Azevedo |
+| Data       | Versão     | Descrição      | Autor                                 |
+| :--------- | :--------- | :------------- | :------------------------------------ |
+| 30/08/2021 | **`1.00`** | Versão Inicial | Alison, Antony, Bruno, Kleber, Minora |
 
+## 1. Objetivo do Projeto
 
-## 1. Objetivo do Projeto 
+O projeto **Colônia de férias** tem como objetivo prover uma solução simples, acessível e padronizada para o o sorteio de vagas de uma temporada da colônia de férias bem como fazer o acompanhamento das turmas como uma aplicativo web.
 
-O projeto __Agendamento de Serviços__ tem como objetivo prover uma solução simples, acessível e padronizada para o agendamento de serviços através da Internet.
+## 2. Descrição do Problema
 
-## 2. Descrição do Problema 
-
-|         __        | __   |
-|:------------------|:-----|
-| **_O problema_**    | Marcar um horário de atendimento com profissionais, como dentistas, médicos, psicólogos, dentro outros, e empresas prestadoras de serviços, como concessionárias de automóveis, eletrônicas, pet-shops, etc.  |
-| **_afetando_**      | Profissionais e empresas que fornecem diversos serviços à sociedade e pessoas que precisam contratar esses serviços, agendando um horário de atendimento. |
-| **_cujo impacto é_**| Dificuldade no agendamento do atendimento, dificuldade na contratação dos serviços, perda de clientes (empresas e profissionais) e não realização de serviços (clientes). |
-| **_uma boa solução seria_** | Um sistema na Internet que permita aos profissionais e empresas informar a disponibilidade de horários de atendimento, facilitando o agendamento desses atendimentos para seus clientes. E para os clientes, um sistema que facilite a busca de profissionais e empresas para agendamento de um atendimento. |
+| \_\_                        | \_\_                                                                                                                                                                                                                                                                                                                                                    |
+| :-------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **_O problema_**            | Os responsáveis de crianças desejam inscrever em uma temporada de colônia de férias e acompanhar o desenvolvimento de suas crianças durante as dinâmicas.                                                                                                                                                                                               |
+| **_afetando_**              | O IFRN promove temporadas de colônia de férias para crianças e os recreadores são alunos do curso de _alguma coisa e lazer_ do campus cidade alta.                                                                                                                                                                                                      |
+| **_cujo impacto é_**        | Dificuldade no sorteio das vagas, acompanhamento das inscrições e pagamentos destas, divulgação de da agenda de dinâmicas bem como as fotos feitas, acompanhamento administrativo, etc                                                                                                                                                                  |
+| **_uma boa solução seria_** | Um sistema na Internet que permita o coordenador da colônia de féria abrir uma temporada, definir os recreadores, definir calendário de dinâmicas, registrar fotos da temporada. Aos responsáveis permitir inscrever e acompanhar sorteio, acompanhar a agenda do dia, ver fotos da turma de suas crianças, notificar à coordenação algum evento... etc |
 
 ## 3. Descrição dos Usuários
 
-| Nome | Descrição | Responsabilidades |
-|:---  |:--- |:--- |
-| Administrador  | Realiza as atividades básicas para o início da operação do sistema | Mantém o cadastro dos funcionários responsáveis pela operação da agenda de serviços |
-| Funcionário  | Realiza as atividades relacionadas ao controle da agenda de serviços | Mantém o cadastro de serviços; consulta a situação das agendas de serviços; mantém a agenda de atendimento; confirma o agendamento de clientes e exclui o agendamento de clientes |
-| Cliente | Realiza as atividades relacionadas ao agendamento do serviço | Realiza o próprio cadastro no sistema; consulta a agenda de serviços e disponibilidades de atendimento; agenda um serviço; consulta seus agendamentos e cancela um agendamento |
+| Nome        | Descrição   | Responsabilidades |
+| :---------- | :---------- | :---------------- |
+| Coordenador | blá blá blá | blá blá blá       |
+| Recreador   | blá blá blá | blá blá blá       |
+| Criança     | blá blá blá | blá blá blá       |
+| Responsável | blá blá blá | blá blá blá       |
 
 ## 4. Descrição do Ambiente dos Usuários
 
-Em várias atividades do cotidiano humano é necessário agendar um horário determinado para que uma ação específica seja realizada. Isso ocorre, por exemplo, quando um automóvel vai ser revisado em uma oficina, quando um médico vai consultar um paciente ou quando consertos diversos (hidráulicos, elétricos, dentre outros) são realizados em uma residência. 
+Desta forma, a ideia central do sistema é permitir que o coordenado lance uma temporada definindo a quantidade e faixa etária das crianças, defina com os recreadores a agenda diária das dinâmicas, modifique a agenda antes e durante a temporada, registre alguma ocorrência com crianças e recreadores, registre fotos da temporada marcando pessoas, etc.
 
-Em muitas dessas situações, o cliente precisa atualmente estabelecer um contato pessoal com o profissional ou com a empresa prestadora do serviço para agendar um atendimento. E, como isso é normalmente realizado por telefone ou aplicativo de mensagens, encontrar um horário de atendimento possível para ambas as partes pode ser custoso, pois há a necessidade de encontrar um horário viável para os dois envolvidos.
+Os recreadores tenham mecanismo de comunicação que permita informar ao coordenador e a outros recreadores, registrar foto de temporada, e registrar ocorrência com crianças e recreadores.
 
-Desta forma, a ideia central do sistema é permitir que empresas e profissionais registrem suas disponibilidades de atendimento e que clientes, em geral, possam consultar e agendar horários para realização e contratação de serviços. Com isso, o sistema pode estabelecer um canal de comunicação mais ágil entre clientes e empresas ou profissionais.
+Os responsáveis inscrevam suas crianças para sorteio de vaga na temporada bem como acomapanharem e audiratem o processo, inscrevam as suas crianças na temporada, ou notifiquem a desistência desta, acompanhem fotos, informações, ocorrências e agenda do dia da temporada.
 
 ## 5. Principais Necessidades dos Usuários
 
-Para empresas e profissionais, a necessidade é divulgar sua disponibilidade de atendimentos para viabilizar, de forma mais eficiente, o atendimento dos seus clientes.
+Para a coordenação é abrir e planejar uma temporada além de administrar durante a temporada as informações e ocorrências.
 
-Para os clientes, as necessidades são encontrar profissionais e empresas prestadoras de serviço e agendar atendimentos com estes de acordo as disponibilidades de tempo dos envolvidos.
+Para os recrutadores é ter um mecanismo de conversação integrado ao aplicativo web que posssa registrar fotos, ocorrências, e informações da temporada.
 
-## 6.	Alternativas Concorrentes
+Para os responsáveis, inscrever no sorteio de vagas, inscrever na temporada, acompanhar a temporada de colônia de férias.
 
-As alternativas concorrentes são, em geral, específicas para uma empresa ou profissional. A ideia do sistema proposto é prover uma solução simples, acessível e padronizada para o agendamento de serviços e que pode ser utilizada por quaisquer profissionais e empresas.
+## 6. Alternativas Concorrentes
 
-## 7.	Visão Geral do Produto
+À pesquisar.
 
-Em resumo, o sistema de Agendamento de Serviços é uma aplicação que permite empresas e profissionais registrarem suas disponibilidades de atendimento aos seus clientes, de forma que estes possam consultar e agendar horários para realização de serviços.
+## 7. Visão Geral do Produto
 
-O sistema deve ter uma interface amigável e permitir o acesso concorrente de clientes para agendamento de um horário de atendimento.
+Em resumo, o sistema de **colônia de férias** é uma aplicação web que permite coordenadores, recrutadores e reponsáveis por crianças promoverem temporadas de colônia de férias para crianças com dinâmicas pré-planejadas na agenda do dia.
+
+O sistema deve ter uma interface web amigável e responsiva além de permitir o acesso concorrente de coordenadores, recreadores e responsáves aos recursos de uma determinada temporada de colônia de férias.
 
 ## 8. Requisitos Funcionais
 
-| Código | Nome | Descrição |
-|:---  |:--- |:--- |
-| RF01 | Entrar no sistema | Usuários devem logar no sistema para acessar as funcionalidades relacionadas ao agendamento |
-| RF02 | Cadastro de Funcionários | Administrador do sistema mantém o cadastro dos funcionários responsáveis pelo gerenciamento das agendas |
-| RF03 | Gerenciamento de Serviços |  Funcionário mantém a relação de serviços prestados pela empresa ou profissional |
-| RF04 | Gerenciamento da Agenda | Funcionário registra os horários disponíveis de atendimento, confirma e cancela o agendamento de clientes |
-| RF05 | Cadastro de Clientes | Cliente deve realizar o auto cadastramento |
-| RF06 | Consulta de Agendas | Cliente consulta agendas de atendimento dos serviços disponíveis, podendo agendar um serviço  |
-| RF07 | Consulta de Agendamento | Cliente consulta atendimentos agendados, podendo cancelar um agendamento |
-
+| Código | Nome                      | Descrição                                                                                     |
+| :----- | :------------------------ | :-------------------------------------------------------------------------------------------- |
+| RF01   | Entrar no sistema         | Usuários devem logar no sistema para acessar as funcionalidades relacionadas ao agendamento   |
+| RF02   | Auto cadastro             | Os usuários devem se auto cadastrar no sistema                                                |
+| RF03   | Sorteio de vaga           |                                                                                               |
+| RF04   | Gerenciamento da Agenda   | Coordenador e recreadores devem planejar e registrar os horários e dinâmicas da agenda do dia |
+| RF05   | Cadastro de coordenadores | Um coordenador pode cadastrar novos coordenadores                                             |
 
 ## 9. Requisitos Não-funcionais
 
- Código | Nome | Descrição | Categoria | Classificação
-|:---  |:--- |:--- |:--- |:--- |
-| RNF01 | Design responsivo | O sistema deve adaptar-se a qualquer tamanho de tela de dispositivo, seja, computador, tablets ou smart phones. | Usabilidade| Obrigatório |
-| RNF02 | Criptografia de dados| Senhas de usuários devem ser gravadas de forma criptografada no banco de dados. | Segurança | Obrigatório |
-| RNF03 | Controle de acesso | Só usuários autenticados podem ter acesso ao sistema, com exceção ao auto cadastramento do usuário. | Segurança | Obrigatório |
-| RNF04 | Tempo de resposta |A comunicação entre o servidor e o cliente deve ocorrer em tempo hábil | Performance | Desejável |
-| RNF05 | Sistema Web | A aplicação deve ser um site. | Arquitetura | Obrigatório |
-| RNF06 | Dados pessoais | Os clientes não devem visualizar dados de outros clientes (na agenda, por exemplo). | Privacidade | Obrigatório |
+| Código | Nome                  | Descrição                                                                                                                                        | Categoria   | Classificação |
+| :----- | :-------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------- | :---------- | :------------ |
+| RNF01  | Design responsivo     | O sistema deve adaptar-se a qualquer dispositivo e consequentemente ao tamanho da tela do dispositivo, seja, computador, tablets ou smartphones. | Usabilidade | Obrigatório   |
+| RNF02  | Criptografia de dados | Senhas de usuários devem ser gravadas de forma criptografada no banco de dados.                                                                  | Segurança   | Obrigatório   |
+| RNF03  | Controle de acesso    | Só usuários autenticados podem ter acesso ao sistema, com exceção ao auto cadastramento do usuário.                                              | Segurança   | Obrigatório   |
+| RNF04  | Tempo de resposta     | A comunicação entre o servidor e o cliente deve ocorrer em tempo hábil                                                                           | Performance | Desejável     |
+| RNF05  | Sistema Web           | A aplicação deve ser um site.                                                                                                                    | Arquitetura | Obrigatório   |
