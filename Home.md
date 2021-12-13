@@ -23,14 +23,14 @@ O projeto **Colônia de férias** tem como objetivo prover uma solução simples
 
 | Nome        | Descrição   | Responsabilidades |
 | :---------- | :---------- | :---------------- |
-| Coordenador | blá blá blá | blá blá blá       |
-| Recreador   | blá blá blá | blá blá blá       |
-| Criança     | blá blá blá | blá blá blá       |
-| Responsável | blá blá blá | blá blá blá       |
+| Coordenador | (Nome)      | (Atribuição)      |
+| Recreador   | (Nome)      | (Atribuição)      |
+| Criança     | (Nome)      | (Atribuição)      |
+| Responsável | (Nome)      | (Atribuição)      |
 
 ## 4. Descrição do Ambiente dos Usuários
 
-Desta forma, a ideia central do sistema é permitir que o coordenado lance uma temporada definindo a quantidade e faixa etária das crianças, defina com os recreadores a agenda diária das dinâmicas, modifique a agenda antes e durante a temporada, registre alguma ocorrência com crianças e recreadores, registre fotos da temporada marcando pessoas, etc.
+Desta forma, a ideia central do sistema é permitir que o coordenador lance uma temporada definindo a quantidade e faixa etária das crianças, defina com os recreadores a agenda diária das dinâmicas, modifique a agenda antes e durante a temporada, registre alguma ocorrência com crianças e recreadores, registre fotos da temporada marcando pessoas, etc.
 
 Os recreadores tenham mecanismo de comunicação que permita informar ao coordenador e a outros recreadores, registrar foto de temporada, e registrar ocorrência com crianças e recreadores.
 
@@ -46,7 +46,7 @@ Para os responsáveis, inscrever no sorteio de vagas, inscrever na temporada, ac
 
 ## 6. Alternativas Concorrentes
 
-À pesquisar.
+Criação de um grupo em alguma rede social (What's App ou Telegram) com os responsáveis das crianças para divulgação das fotos das atividades; a alternativa seria melhor em termos de praticidade e interação.
 
 ## 7. Visão Geral do Produto
 
@@ -60,7 +60,7 @@ O sistema deve ter uma interface web amigável e responsiva além de permitir o 
 | :----- | :------------------------ | :-------------------------------------------------------------------------------------------- |
 | RF01   | Entrar no sistema         | Usuários devem logar no sistema para acessar as funcionalidades relacionadas ao agendamento   |
 | RF02   | Auto cadastro             | Os usuários devem se auto cadastrar no sistema                                                |
-| RF03   | Sorteio de vaga           |                                                                                               |
+| RF03   | Sorteio de vaga           | Coordenador deve listar todos os interessados e realizar um sorteio através do sistema        |
 | RF04   | Gerenciamento da Agenda   | Coordenador e recreadores devem planejar e registrar os horários e dinâmicas da agenda do dia |
 | RF05   | Cadastro de coordenadores | Um coordenador pode cadastrar novos coordenadores                                             |
 
