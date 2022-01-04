@@ -34,7 +34,7 @@ Desta forma, a ideia central do sistema é permitir que o coordenador lance uma 
 
 Os recreadores tenham mecanismo de comunicação que permita informar ao coordenador e a outros recreadores, registrar foto de temporada, e registrar ocorrência com crianças e recreadores.
 
-Os responsáveis inscrevam suas crianças para sorteio de vaga na temporada bem como acomapanharem e audiratem o processo, inscrevam as suas crianças na temporada, ou notifiquem a desistência desta, acompanhem fotos, informações, ocorrências e agenda do dia da temporada.
+Os responsáveis inscrevam suas crianças para sorteio de vaga na temporada bem como acompanharem e auditarem o processo, inscrevam as suas crianças na temporada, ou notifiquem a desistência desta, acompanhem fotos, informações, ocorrências e agenda do dia da temporada.
 
 ## 5. Principais Necessidades dos Usuários
 
