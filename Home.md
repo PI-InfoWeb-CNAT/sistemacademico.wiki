@@ -46,7 +46,7 @@ Para os responsáveis, inscrever no sorteio de vagas, inscrever na temporada, ac
 
 ## 6. Alternativas Concorrentes
 
-Criação de um grupo em alguma rede social (What's App ou Telegram) com os responsáveis das crianças para divulgação das fotos das atividades; a alternativa seria melhor em termos de praticidade e interação.
+Criação de um grupo em alguma rede social (What's App ou Telegram) com os responsáveis das crianças para divulgação das fotos das atividades; a alternativa seria melhor em termos de praticidade e interação. O mesmo também serviria para a necessidade dos recrutadores.
 
 ## 7. Visão Geral do Produto
 
